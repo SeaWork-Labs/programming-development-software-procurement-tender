@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "编程开发软件采购招投标商机搜索"
+display_name_en: "Programming Development Software Procurement Tender Search"
+short_description: "搜索编程开发软件采购招标与中标公告，区分软件产品和服务边界"
+description: "依据公告搜索编程开发软件采购招中标，区分开发工具、许可和定制开发服务，不推定规格、资格或分包。"
+default_prompt: "使用 $programming-development-software-procurement-tender 搜索编程开发软件采购招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查近30天全国“编程开发软件采购”的招标和中标公告，先给我第一页。"
+  - "查广东近30天同时涉及编程开发软件和采购的公告，标明实际命中依据。"
+  - "核验我提供的编程开发软件采购公告，区分软件产品、许可范围和交付要求。"
+examples_en:
+  - "Find nationwide tender and award notices for programming development software procurement from the last 30 days; show only the first page."
+  - "Find Guangdong notices from the last 30 days that mention programming development software and procurement together; state the actual evidence."
+  - "Review my programming development software procurement notice and distinguish software products, license scope, and deliverables."
+interface:
+  display_name: "编程开发软件采购招投标商机搜索"
+  short_description: "搜索编程开发软件采购招标与中标公告，区分软件产品和服务边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $programming-development-software-procurement-tender 搜索编程开发软件采购招投标商机，默认合并招标和中标首页并保留原文依据。"
